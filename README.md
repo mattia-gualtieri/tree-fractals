@@ -54,6 +54,6 @@ Be sure to enjoy this application and let others know of this too, so that you c
 
 ## Authors
 
-* `Luca Ferraro` (lucadamiano2003@gmail.com)
-* `Mattia Gualtieri` (mattiagua03@gmail.com) 
+* [@ferraro-luca](https://github.com/ferraro-luca)
+* [@mattia-gualtieri](https://github.com/mattia-gualtieri) 
 
